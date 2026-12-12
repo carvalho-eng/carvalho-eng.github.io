@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carvalho-eng.github.io/sitemap.xml
